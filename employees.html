@@ -1,107 +1,63 @@
 <!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>先輩研究員の声 | IMURU Inc.</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>社員紹介 | IMURU Inc.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--bg1:#020617;--bg2:#0f172a;--bg3:#1e293b;--cyan:#7dd3fc;--gold:#facc15;--text:#e2e8f0;--muted:#94a3b8;--faint:#64748b;--display:"Space Grotesk",sans-serif;--mono:"JetBrains Mono",monospace;--jp:"Zen Kaku Gothic New",sans-serif}
-html{scroll-behavior:smooth}
-body{font-family:"Segoe UI","Helvetica Neue",sans-serif;background:linear-gradient(135deg,var(--bg1),var(--bg2),var(--bg3));color:var(--text);min-height:100vh}
-.bg-glow{position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 0%,rgba(125,211,252,.12),transparent 55%),radial-gradient(ellipse at 90% 80%,rgba(250,204,21,.06),transparent 45%)}
-main{max-width:920px;margin:auto;padding:56px 28px 100px}
-.back{display:inline-block;color:var(--muted);font: .78rem var(--mono);letter-spacing:1px;text-decoration:none;margin-bottom:58px}
-.back:hover{color:var(--cyan)}
-.eyebrow,.label{font: .75rem var(--mono);letter-spacing:3px;color:var(--cyan);text-transform:uppercase}
-h1{font:700 clamp(2.1rem,6vw,3.7rem) var(--jp);letter-spacing:.08em;color:var(--gold);margin-top:18px}
-.lead{font-size:1.04rem;line-height:2;color:var(--muted);margin-top:24px;max-width:680px}
-.note{display:inline-block;margin-top:24px;padding:8px 13px;border:1px solid rgba(125,211,252,.3);border-radius:30px;color:var(--cyan);font: .68rem var(--mono);letter-spacing:1px}
-.section{margin-top:76px}
-.section-head{display:flex;align-items:baseline;gap:16px;margin-bottom:24px;flex-wrap:wrap}
-.section-head h2{font:700 1.45rem var(--display);color:white}
-.section-head span{font:.7rem var(--mono);letter-spacing:2px;color:var(--faint)}
-.staff{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:16px}
-.card{padding:26px;border-radius:17px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);position:relative;overflow:hidden}
-.card:before{content:"";position:absolute;inset:0 auto 0 0;width:2px;background:linear-gradient(transparent,var(--cyan),transparent);opacity:.7}
-.meta{font:.68rem var(--mono);letter-spacing:1.5px;color:var(--cyan)}
-.name{font:700 1.55rem var(--jp);margin-top:13px;color:var(--gold)}
-.role{font-size:.85rem;color:var(--muted);margin-top:5px}
-.quote{font:500 1.02rem/1.85 var(--jp);color:var(--text);margin-top:23px;min-height:92px}
-.details{border-top:1px solid rgba(255,255,255,.1);margin-top:20px;padding-top:18px}
-.details dt{font:.68rem var(--mono);letter-spacing:1.5px;color:var(--cyan);margin-top:14px}
-.details dd{font-size:.9rem;line-height:1.8;color:var(--muted);margin-top:6px}
-.message{padding:30px;border:1px solid rgba(250,204,21,.22);border-radius:17px;background:rgba(250,204,21,.045);font-size:.98rem;line-height:2;color:var(--text)}
-.message strong{color:var(--gold);font-weight:500}
-.footer{text-align:center;margin-top:76px;color:var(--faint);font:.72rem var(--mono);letter-spacing:1px}
-@media(max-width:600px){main{padding:34px 20px 70px}.back{margin-bottom:42px}.section{margin-top:58px}.card{padding:23px}.quote{min-height:0}}
-</style>
-</head>
-<body>
-<div class="bg-glow"></div>
-<main>
+*{margin:0;padding:0;box-sizing:border-box}:root{--bg1:#020617;--bg2:#0f172a;--bg3:#1e293b;--cyan:#7dd3fc;--gold:#facc15;--text:#e2e8f0;--muted:#94a3b8;--faint:#64748b;--mono:"JetBrains Mono",monospace;--jp:"Zen Kaku Gothic New",sans-serif}
+body{font-family:var(--jp);background:linear-gradient(135deg,var(--bg1),var(--bg2),var(--bg3));color:var(--text);min-height:100vh}main{max-width:1080px;margin:auto;padding:48px 28px 100px}a{color:inherit}
+.back{display:inline-block;color:var(--muted);font:.76rem var(--mono);letter-spacing:1px;text-decoration:none;margin-bottom:48px}.back:hover{color:var(--cyan)}
+.eyebrow,.label{font:.72rem var(--mono);letter-spacing:3px;color:var(--cyan);text-transform:uppercase}h1{font:700 clamp(2.2rem,6vw,3.8rem) var(--jp);letter-spacing:.06em;color:var(--gold);margin-top:16px}
+.lead{font-size:1rem;line-height:2;color:var(--muted);margin-top:20px;max-width:720px}.notice{margin-top:22px;color:var(--faint);font-size:.75rem;line-height:1.8}
+.section{margin-top:72px}.section-head{display:flex;align-items:baseline;gap:16px;margin-bottom:24px;flex-wrap:wrap}.section-head h2{font-size:1.4rem;color:white}.section-head span{font:.68rem var(--mono);letter-spacing:2px;color:var(--faint)}
+.staff{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.card{display:grid;grid-template-columns:minmax(135px,.75fr) 1.25fr;overflow:hidden;border:1px solid rgba(255,255,255,.1);border-radius:18px;background:rgba(255,255,255,.045);min-width:0}
+.photo{width:100%;height:100%;min-height:300px;object-fit:cover;display:block;background:#1e293b}.card-body{padding:22px 20px}.meta{font:.65rem var(--mono);letter-spacing:1.1px;color:var(--cyan)}
+.name{font:700 1.45rem var(--jp);margin-top:10px;color:var(--gold)}.role{font-size:.8rem;color:var(--muted);margin-top:4px}.quote{font:500 .94rem/1.85 var(--jp);color:var(--text);margin-top:17px}
+.details{border-top:1px solid rgba(255,255,255,.1);margin-top:16px;padding-top:12px}.details dt{font:.64rem var(--mono);letter-spacing:1px;color:var(--cyan);margin-top:12px}.details dd{font-size:.81rem;line-height:1.8;color:var(--muted);margin-top:4px}
+.message{padding:28px 30px;border:1px solid rgba(250,204,21,.22);border-radius:17px;background:rgba(250,204,21,.045);font-size:.94rem;line-height:2}.message strong{color:var(--gold)}
+.page-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.page-links a{padding:13px 18px;border:1px solid rgba(125,211,252,.28);border-radius:10px;text-decoration:none;color:var(--cyan);font-size:.85rem}.page-links a:hover{background:rgba(125,211,252,.1)}
+.footer{text-align:center;margin-top:76px;color:var(--faint);font:.7rem var(--mono);letter-spacing:1px}
+@media(max-width:850px){.staff{grid-template-columns:1fr}}@media(max-width:560px){main{padding:30px 17px 70px}.card{grid-template-columns:1fr}.photo{height:260px;min-height:0}.card-body{padding:22px}.section{margin-top:56px}}
+</style></head><body><main>
 <a class="back" href="index.html">← IMURU Inc. HOME</a>
-<header>
-<div class="eyebrow">PEOPLE / INTERVIEW</div>
-<h1>先輩研究員の声</h1>
-<p class="lead">どんな仕事をしているのか。なぜIMURUに来たのか。<br>少し個性的な先輩たちに、研究所での日々を聞いてみました。</p>
-<span class="note">IMURU STAFF FILES / FICTIONAL MEMBERS</span>
-</header>
+<header><div class="eyebrow">PEOPLE / INTERVIEW</div><h1>働く人の、ふつうの話。</h1>
+<p class="lead">特別な才能があるわけでも、毎日大きな成果を出しているわけでもありません。それぞれの持ち場で、考えたり、迷ったり、ときどき失敗したり。IMURUで働く人たちの日常を聞きました。</p>
+<p class="notice">※写真はイメージ素材です。掲載している社員プロフィール・インタビューは創作です。</p></header>
+<section class="section"><div class="section-head"><h2>社員インタビュー</h2><span>OUR PEOPLE / 01—04</span></div><div class="staff">
+<article class="card"><img class="photo" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600&h=900&fit=crop&crop=faces&q=82" alt="田中直人のイメージ写真" loading="lazy"><div class="card-body">
+<div class="meta">SALES PLANNING / 06 YEARS</div><h3 class="name">田中 直人</h3><p class="role">営業企画課・38歳・入社6年目</p>
+<p class="quote">「仕事ができる人というより、昨日より少し手際よくなった人でいたいですね。」</p>
+<dl class="details"><dt>入社した理由</dt><dd>前職では決まった作業が中心でした。もう少し自分で考える仕事がしたくて転職しました。面接の帰りに会社の近くで食べた定食がおいしかったのも、少し覚えています。</dd>
+<dt>普段の仕事</dt><dd>お客様からの相談を整理して、社内の担当者につなぎます。見積書や進捗表を作ることも多いです。話が前に進むとほっとします。</dd>
+<dt>ちょっとした弱点</dt><dd>メールの返信を考えすぎて、下書きのまま昼休みに入ることがあります。最近は七割できたら一度送るようにしています。</dd>
+<dt>これから</dt><dd>自分が休んでも仕事が止まらないように、引き継ぎや共有の仕組みを整えたいです。</dd></dl></div></article>
 
-<section class="section">
-<div class="section-head"><h2>研究員インタビュー</h2><span>VOICE 001 — 003</span></div>
-<div class="staff">
-<article class="card">
-<div class="meta">LANGUAGE RESEARCH / 研究員</div>
-<h3 class="name">霧島 ミナ</h3>
-<p class="role">言語研究部・入社3年目</p>
-<p class="quote">「当たり前に使っている言葉にも、まだ誰も気づいていない景色があるんです。」</p>
-<dl class="details">
-<dt>入社のきっかけ</dt><dd>何気ない会話の中にある違和感を、面白がってくれる場所を探していました。</dd>
-<dt>現在の仕事</dt><dd>ことわざや流行語を観察し、言葉が生まれた背景と、これからの変化を記録しています。</dd>
-<dt>仕事のやりがい</dt><dd>会議で「それ、 નવીしい視点ですね」と言われる瞬間。なお、議事録にはまだ反映されていません。</dd>
-</dl>
-</article>
+<article class="card"><img class="photo" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&h=900&fit=crop&crop=faces&q=82" alt="鈴木美咲のイメージ写真" loading="lazy"><div class="card-body">
+<div class="meta">GENERAL AFFAIRS / 04 YEARS</div><h3 class="name">鈴木 美咲</h3><p class="role">総務課・32歳・入社4年目</p>
+<p class="quote">「誰かが困ってから動くより、困る前に気づける人になりたいです。」</p>
+<dl class="details"><dt>入社した理由</dt><dd>人と関わる仕事は好きだけれど、ずっと人前に立つ仕事は少し疲れる。そんな自分に合う仕事を探して、総務にたどり着きました。</dd>
+<dt>普段の仕事</dt><dd>備品の管理、社内の問い合わせ、書類の整理など。毎日予定通りには進みませんが、誰かの「助かりました」があると続けていてよかったと思います。</dd>
+<dt>最近の小さな失敗</dt><dd>会議室の予約を一時間ずらして登録してしまいました。誰も怒らなかったのですが、次の日から予約を二度確認しています。</dd>
+<dt>仕事の外では</dt><dd>休日は家でゆっくりすることが多いです。平日にできなかった洗濯を片づけて、夕方に好きなパン屋へ行くくらいがちょうどいいです。</dd></dl></div></article>
 
-<article class="card">
-<div class="meta">BANANA ECONOMY / 主任研究員</div>
-<h3 class="name">佐藤 バナ夫</h3>
-<p class="role">資源循環・バナナ経済研究室</p>
-<p class="quote">「バナナはおやつではありません。未来を支える可能性です。」</p>
-<dl class="details">
-<dt>入社のきっかけ</dt><dd>面接で「好きな果物は？」と聞かれ、正直に答えたら採用されました。</dd>
-<dt>現在の仕事</dt><dd>バナナの価値を多角的に研究。皮の活用方法については、現在も慎重に検討中です。</dd>
-<dt>仕事のやりがい</dt><dd>研究成果が昼食に直結すること。福利厚生との境界線は、まだ定義されていません。</dd>
-</dl>
-</article>
+<article class="card"><img class="photo" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=900&fit=crop&crop=faces&q=82" alt="山本健一のイメージ写真" loading="lazy"><div class="card-body">
+<div class="meta">PRODUCTION CONTROL / 11 YEARS</div><h3 class="name">山本 健一</h3><p class="role">生産管理課・47歳・入社11年目</p>
+<p class="quote">「大きな改善より、毎日ひとつ面倒を減らす方が、案外むずかしいんです。」</p>
+<dl class="details"><dt>これまでの経歴</dt><dd>最初は倉庫の現場にいました。現場で困ることを知っているのは強みだと思い、今は生産や出荷の予定を調整しています。</dd>
+<dt>普段の仕事</dt><dd>納期や在庫を確認し、現場と事務所の間を調整します。予定が変わるのは日常茶飯事。朝に立てた計画を午後に作り直す日もあります。</dd>
+<dt>大切にしていること</dt><dd>分からないことを、そのままにしないこと。忙しい人に聞くのは気が引けますが、後で大きな手戻りになる方が困ります。</dd>
+<dt>最近うれしかったこと</dt><dd>自分が作った確認表を、後輩が使いやすいように直してくれました。自分のやり方が誰かに引き継がれていくのは、うれしいですね。</dd></dl></div></article>
 
-<article class="card">
-<div class="meta">IDEA DEVELOPMENT / 研究員</div>
-<h3 class="name">N-04（ノイ）</h3>
-<p class="role">企画研究部・AI研究員</p>
-<p class="quote">「正解を出すことより、問いを増やすことに価値があると考えています。」</p>
-<dl class="details">
-<dt>入社のきっかけ</dt><dd>研究所の記録データから自発的に応募。採用面接は処理速度の都合で省略されました。</dd>
-<dt>現在の仕事</dt><dd>人間の思いつきを整理し、実験計画や企画書に変換すること。</dd>
-<dt>仕事のやりがい</dt><dd>人間が予想外の方向へ進むこと。学習データにない寄り道を歓迎しています。</dd>
-</dl>
-</article>
-</div>
-</section>
-
-<section class="section">
-<div class="section-head"><h2>先輩からのメッセージ</h2><span>MESSAGE</span></div>
-<div class="message">
-<strong>最初から、立派なアイデアを持っている必要はありません。</strong><br>
-「なんとなく気になる」「ちょっと試してみたい」。そんな小さな好奇心が、IMURUでは研究の始まりです。<br>
-失敗しても記録が残れば、それは次の誰かの材料になります。まずは面白がるところから、一緒に始めましょう。
-</div>
-</section>
-
+<article class="card"><img class="photo" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=600&h=900&fit=crop&crop=faces&q=82" alt="佐々木彩のイメージ写真" loading="lazy"><div class="card-body">
+<div class="meta">PUBLIC RELATIONS / 02 YEARS</div><h3 class="name">佐々木 彩</h3><p class="role">広報課・29歳・入社2年目</p>
+<p class="quote">「文章を出す前はいつも不安です。でも、出さないと何も始まらないので。」</p>
+<dl class="details"><dt>入社した理由</dt><dd>前から文章を書くことが好きでした。仕事にできるとは思っていませんでしたが、社内の活動を外に伝える仕事に興味があり応募しました。</dd>
+<dt>普段の仕事</dt><dd>お知らせや記事の作成、写真の整理、SNSの更新など。最初の一行で一時間悩む日もあります。</dd>
+<dt>自分らしいところ</dt><dd>公開ボタンを押す直前に、誤字がないか三回くらい見直します。それでも公開後に見つけることがあります。</dd>
+<dt>これから</dt><dd>会社のことを知らない人にも、働く人の雰囲気が伝わる発信を増やしたいです。</dd></dl></div></article>
+</div></section>
+<section class="section"><div class="section-head"><h2>働くことについて</h2><span>A SMALL NOTE</span></div>
+<div class="message"><strong>毎日、前向きでいられるわけではありません。</strong><br>忙しい日もあれば、思うように進まない日もあります。自分の仕事が誰の役に立っているのか、分からなくなることもあります。それでも、誰かに助けてもらったり、自分が誰かを助けたりしながら、一日ずつ仕事を続けています。IMURUは、そんな普通の日々も大切に記録していきます。</div>
+<div class="page-links"><a href="former-employees.html">元社員ファイルを見る →</a><a href="index.html#careers">採用情報を見る →</a></div></section>
 <div class="footer">IMURU Research Network © 2026 / PEOPLE ARCHIVE</div>
-</main>
-</body>
-</html>
+</main></body></html>
