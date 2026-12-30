@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>研究支援室｜IMURU研究所</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark}body{margin:0;min-height:100vh;background:linear-gradient(135deg,#020617,#0f172a,#1e293b);color:#e2e8f0;font:16px/1.8 system-ui,sans-serif}.bg{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}.overlay{position:fixed;inset:0;background:radial-gradient(ellipse at 50% 0%,#0f172a99,#020617e8 80%);z-index:-1}main{max-width:960px;padding:36px 30px 60px;margin:auto}a{color:#7dd3fc}nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}.preview{color:#facc15;border:1px solid #facc1560;padding:4px 12px;border-radius:8px}.hero{padding:65px 0 38px}small, .muted{color:#94a3b8}.eyebrow{font:13px ui-monospace,monospace;letter-spacing:3px;color:#7dd3fc}h1{font-size:clamp(34px,6vw,56px);letter-spacing:.07em;margin:10px 0 12px;line-height:1.2}h2{font-size:21px;margin:0 0 10px}p{margin:0 0 14px}.lead{font-size:18px;max-width:660px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:#0f172ac9;border:1px solid #7dd3fc30;border-radius:16px;padding:26px;box-shadow:0 14px 35px #0002}.money{margin-top:24px;border-color:#facc1555;background:#17202bc9}.price{font-weight:700;color:#facc15;font-size:30px;line-height:1.6}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.btn{font:600 14px/1.5 system-ui,sans-serif;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;border-radius:10px;border:1px solid #7dd3fc65;background:#143048;color:#e2e8f0;text-decoration:none;cursor:pointer}.btn:hover{background:#22425e}.btn:focus-visible{outline:2px solid #facc15;outline-offset:3px}.gold{background:#5b4920;border-color:#facc1580;color:#fef3c7}.disabled{cursor:not-allowed;opacity:.65}.rule{height:1px;background:#ffffff20;margin:28px 0}.foot{font-size:13px;line-height:1.8;color:#94a3b8}.status{margin-top:12px;min-height:1.4em;font-size:13px;color:#facc15}.tiny{font-size:13px}.share-url{display:none;width:100%;margin-top:10px;padding:10px;background:#020617;border:1px solid #7dd3fc80;border-radius:7px;color:#e2e8f0}.share-url.show{display:block}@media(max-width:650px){main{padding:24px 18px 42px}.grid{grid-template-columns:1fr}.hero{padding:44px 0 24px}.card{padding:20px}}@media(prefers-reduced-motion:reduce){.bg{display:none}}
+</style>
+<script src="analytics.js" defer></script>
+<link rel="stylesheet" href="researcher.css">
+<script src="researcher.js" defer></script>
+</head>
+<body>
+<video class="bg" autoplay muted loop playsinline aria-hidden="true"><source src="images/motion_2.0-fast_A_single_amoeba_its_translucent_form_subtly_pulsing_begins_a_slow_deliberate_mov-0.mp4" type="video/mp4"></video><div class="overlay"></div>
+<main>
+<nav><a href="index.html">← 研究所トップ</a></nav>
+<header class="hero"><div class="eyebrow">RESEARCH SUPPORT</div><h1>研究支援室</h1><p class="lead">無駄なことに、少しだけ価値を感じてくださる方へ。</p><p class="muted">当研究所は、好奇心と皆様の寛容さによって存続しております。応援の方法は、金銭に限りません。</p></header>
+<section class="grid" aria-label="無料の応援">
+<article class="card"><h2>研究所を紹介する</h2><p>誰かの暇つぶしに、当研究所をご紹介ください。紹介した相手が困惑する可能性があります。</p><button class="btn" id="copy">研究所のURLをコピー</button><input id="share-url" class="share-url" spellcheck="false" readonly aria-label="研究所URL" value="https://imurulab.github.io/imurulab/"><div class="status" id="copy-status" role="status"></div></article>
+<article class="card"><h2>IMURUの作品を楽しむ</h2><p>音楽や映像に興味を持っていただくだけでも、次の制作の励みになります。</p><div class="actions"><a class="btn" target="_blank" rel="noopener noreferrer" href="https://open.spotify.com/artist/0oNsvbcBUtlcrwX3NywQ9F">Spotifyで聴く</a><a class="btn" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/channel/UCXdY0X0btjsLVZ8j6uXxFaA">YouTubeを見る</a></div></article>
+</section>
+<section class="card money"><div class="eyebrow">OPTIONAL SUPPORT</div><h2>研究活動を金銭で応援する</h2><p>今後のWebサイト・楽曲・コンテンツ制作への任意の応援です。支援の有無によって、研究員としての待遇や閲覧権限は変わりません。</p><p class="muted tiny">金銭支援の受付方法を準備中です。現時点ではお支払いはできません。</p></section>
+<div class="rule"></div><p class="foot">IMURU研究所は個人の創作活動です。公益法人・慈善団体ではありません。支援は任意で、研究成果や返礼、雇用、優遇をお約束するものではありません。決済開始時には受取先と手数料等の案内を明示します。</p><p class="foot"><a href="privacy.html">アクセス解析とプライバシー設定</a></p>
+</main>
+<script>
+"use strict";
+const url="https://imurulab.github.io/imurulab/";
+document.getElementById("copy").addEventListener("click",async()=>{
+ const status=document.getElementById("copy-status"),field=document.getElementById("share-url");
+ try{await navigator.clipboard.writeText(url);status.textContent="研究所のURLをコピーしました。";}
+ catch{field.classList.add("show");field.focus();field.select();status.textContent="URLを選択しました。コピーして共有してください。";}
+});
+</script>
+</body></html>
