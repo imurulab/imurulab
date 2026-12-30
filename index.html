@@ -586,6 +586,21 @@ main{
 }
 
 .study-lab-tile{border-color:rgba(125,211,252,.38);background:rgba(14,116,144,.10)}
+
+/* 公開研究所の散策案内（登録・外部通信不要） */
+.tour-entry{display:inline-flex;align-items:center;justify-content:center;margin-top:24px;padding:12px 22px;border:1px solid rgba(250,204,21,.5);border-radius:10px;background:rgba(250,204,21,.10);color:var(--gold);text-decoration:none;font-size:.95rem;transition:.2s}
+.tour-entry:hover,.tour-entry:focus-visible{background:rgba(250,204,21,.22)}
+.hero .imr-hero-link{margin-top:12px}
+.tour-intro{margin-bottom:22px}
+.tour-guide{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 16px}
+.tour-guide button{font:inherit;cursor:pointer;text-align:left}
+.tour-guide .tour-entry{margin:0}
+.tour-guide .imr-btn{padding:12px 18px}
+.tour-note{font-size:.85rem;line-height:1.7;color:var(--muted);margin-top:18px}
+.tour-grid .d-note{line-height:1.6}
+.tour-grid .division-tile{min-height:145px}
+@media(max-width:700px){.hero{padding:28px 20px 72px}.tour-guide{align-items:stretch}.tour-guide>*{flex:1;min-width:0;justify-content:center;text-align:center}.tour-grid .division-tile{min-height:0}}
+
 </style>
 <script src="analytics.js" defer></script>
 <link rel="stylesheet" href="researcher.css">
@@ -613,6 +628,7 @@ main{
   <h1 class="logo">IMURU Inc.</h1>
   <p class="subtitle">未来創造研究企業</p>
   <p class="tagline">「遊びから、未来を作る。」</p>
+  <a href="#tour" class="tour-entry">研究所を見学する ↓</a>
   <div class="scroll-cue">SCROLL ▾</div>
 </header>
 
@@ -638,6 +654,26 @@ main{
       <span>新規事業</span>
       <span>バナナ経済研究</span>
     </div>
+  </section>
+
+
+  <section class="section" id="tour" aria-labelledby="tour-heading">
+    <div class="section-label">Visitor Route / 所内散策</div>
+    <h2 id="tour-heading" class="philosophy-text">研究所を自由に見学する。</h2>
+    <p class="text tour-intro">何を研究するかは、訪れてから決めても構いません。<br>道に迷った場合は、迷ったことを研究成果にはせず、足跡として残してください。</p>
+    <div class="tour-guide">
+      <button type="button" class="tour-entry" id="tour-random">行き先は研究所に任せる →</button>
+      <button type="button" class="imr-btn" data-imr-open="id">見学用の研究員証を発行する</button>
+    </div>
+    <div class="division-grid tour-grid">
+      <a class="division-tile" href="research.html"><span class="d-icon">🧪</span><span class="d-en">研究活動を覗く</span><span class="d-note">何をしているのかは、研究ログを読んでご判断ください。</span></a>
+      <a class="division-tile" href="inventions.html"><span class="d-icon">🛠️</span><span class="d-en">あるはずのない発明を見る</span><span class="d-note">実用性については、現段階では責任を負いかねます。</span></a>
+      <a class="division-tile" href="employees.html"><span class="d-icon">👥</span><span class="d-en">働いていることになっている人々</span><span class="d-note">肩書と実態の違いは、ご自身で発見してください。</span></a>
+      <a class="division-tile" href="former-employees.html"><span class="d-icon">📂</span><span class="d-en">元社員ファイルを閲覧する</span><span class="d-note">現在の社員紹介だけでは分からないこともあります。</span></a>
+      <a class="division-tile" href="unsolved.html"><span class="d-icon">❔</span><span class="d-en">答えのない問いを考える</span><span class="d-note">結論を出していただく必要はありません。</span></a>
+      <a class="division-tile" href="study.html"><span class="d-icon">🎧</span><span class="d-en">たまには真面目に学ぶ</span><span class="d-note">英単語ラップの復習ラボ。無料で利用できます。</span></a>
+    </div>
+    <p class="tour-note">見学用の研究員証、参加目的、気になる登録、足跡はこのブラウザ内の体験機能です。所内の伝言は架空の自動メッセージです。実際の会員登録・研究員同士の交流はまだ受け付けていません。</p>
   </section>
 
   <section class="section divisions">
@@ -811,6 +847,12 @@ document.querySelectorAll(".lockable").forEach(function(tile){
       badge.textContent = "";
     }
   }
+});
+
+// 公開ページのみを対象とする散策ルート。通信・個人情報の送信なし。
+document.getElementById("tour-random").addEventListener("click", function(){
+  const routes = ["research.html","inventions.html","employees.html","former-employees.html","unsolved.html","study.html"];
+  window.location.assign(routes[Math.floor(Math.random()*routes.length)]);
 });
 
 const messages=[
