@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="金融資産、毎月の積立、生活費、運用利回り、副業収入からFIREの目安と資産推移を無料で試算。">
+<title>FIRE計算機｜IMURU 人生資産研究部</title>
+<style>
+:root{color-scheme:light;--paper:#f5f4ee;--ink:#192921;--muted:#65736a;--green:#17694e;--line:#dce0d6;--white:#fff;--accent:#cc7b41}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;line-height:1.65}main{max-width:1080px;margin:auto;padding:0 24px 48px}header{padding:25px 0 17px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:14px}.brand{font-weight:850;letter-spacing:.16em;font-size:19px}.dept{font-size:12px;color:var(--muted);letter-spacing:.07em}.hero{padding:35px 0 24px}.hero h1{margin:0;font-size:clamp(31px,5vw,49px);letter-spacing:-.045em;line-height:1.18}.hero p{margin:12px 0 0;color:var(--muted);font-size:15px}.layout{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:20px;align-items:start}.panel{background:var(--white);border:1px solid var(--line);border-radius:17px;padding:22px;min-width:0}.panel h2{font-size:19px;margin:0 0 16px}.inputs{display:grid;grid-template-columns:1fr 1fr;gap:15px 12px}.field{min-width:0}.field label{display:block;font-size:12px;font-weight:700;margin-bottom:5px}.inputwrap{display:flex;align-items:center;border:1px solid #cfd7cd;border-radius:9px;background:#fbfcfa;overflow:hidden}.inputwrap:focus-within{outline:2px solid var(--green);outline-offset:2px}.inputwrap input{min-width:0;width:100%;padding:11px 9px;font:inherit;font-size:16px;font-weight:700;color:var(--ink);border:0;background:transparent;outline:none;font-variant-numeric:tabular-nums}.unit{padding-right:9px;color:var(--muted);font-size:12px;white-space:nowrap}.wide{grid-column:1/-1}.sub{font-size:12px;color:var(--muted);margin:5px 0 0}.actions{display:flex;gap:8px;margin-top:19px}button{border:1px solid var(--line);border-radius:9px;font:inherit;min-height:44px;padding:9px 14px;background:white;color:var(--ink);cursor:pointer;font-weight:700}button.primary{background:var(--green);color:white;border-color:var(--green);flex:1}button:focus-visible{outline:3px solid #8bb7a1;outline-offset:3px}.error{font-size:13px;color:#9c3027;margin:12px 0 0}.result{display:grid;gap:15px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px}.metric{border:1px solid var(--line);border-radius:13px;padding:15px 14px;background:#fafbf7;min-width:0}.metric.main{background:#e6f1e9;border-color:#cbdfce}.metric .label{font-size:12px;font-weight:700;color:var(--muted)}.big{display:block;font-size:clamp(22px,3.5vw,33px);line-height:1.25;font-weight:850;letter-spacing:-.04em;margin:9px 0 5px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.metric small{display:block;color:var(--muted);font-size:12px}.summary{font-size:14px;background:#f5f6f0;border-radius:9px;padding:12px;margin:0}.charthead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}.charthead h2{margin:0}.charthead span{font-size:12px;color:var(--muted)}canvas{width:100%;height:250px;display:block}.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12px;color:var(--muted)}.legend span{display:flex;align-items:center;gap:6px}.swatch{width:19px;border-top:3px solid var(--green)}.swatch.ret{border-color:var(--accent)}.swatch.target{border-top:2px dashed #7b8274}.milestones{width:100%;border-collapse:collapse;font-size:13px}.milestones th,.milestones td{border-bottom:1px solid var(--line);padding:9px 4px;text-align:left}.milestones td:last-child{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}.notes{margin-top:20px}.notes h2{margin-bottom:8px}.notes ul{padding-left:20px;margin:9px 0;font-size:13px;color:var(--muted)}.formula{font-size:14px;background:#f5f6f0;padding:14px;border-radius:10px;overflow-wrap:anywhere}.notes p,footer{font-size:12px;color:var(--muted)}footer{margin-top:24px;border-top:1px solid var(--line);padding-top:12px}
+@media(max-width:760px){main{padding:0 14px 30px}.layout{grid-template-columns:1fr;gap:14px}.hero{padding:27px 0 20px}.panel{padding:17px}.metric{padding:12px 10px}canvas{height:225px}.big{font-size:25px}}@media(max-width:350px){.metrics{grid-template-columns:1fr}.inputs{gap:10px 7px}.inputwrap input{padding-left:6px}.unit{padding-right:5px}}
+header .brand{color:var(--ink);text-decoration:none} .labnav{display:flex;gap:10px 18px;flex-wrap:wrap;padding:12px 0 0;font-size:13px}.labnav a{color:var(--green);text-underline-offset:3px}header .brand:focus-visible,.labnav a:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<header><a class="brand" href="index.html">IMURU</a><div class="dept">研究所 / 人生資産研究部</div></header>
+<nav class="labnav" aria-label="研究部内ナビゲーション"><a href="life-assets.html">人生資産研究部へ戻る</a><a href="leisure-timer.html">人生余暇時間タイマー</a></nav>
+<section class="hero"><h1>FIRE計算機</h1><p>資産・生活費・働き方から、経済的自立の目安を試算します。</p></section>
+<div class="layout">
+<section class="panel" aria-labelledby="input-title">
+<h2 id="input-title">シミュレーション条件</h2>
+<form id="form">
+<div class="inputs">
+<div class="field"><label for="age">現在の年齢</label><div class="inputwrap"><input id="age" type="number" min="18" max="100" step="1" value="40" required><span class="unit">歳</span></div></div>
+<div class="field"><label for="assets">現在の金融資産</label><div class="inputwrap"><input id="assets" type="number" min="0" max="1000000" step="any" value="1000" required><span class="unit">万円</span></div></div>
+<div class="field"><label for="saving">毎月の積立額</label><div class="inputwrap"><input id="saving" type="number" min="0" max="10000" step="any" value="10" required><span class="unit">万円</span></div></div>
+<div class="field"><label for="spending">FIRE後の生活費（月）</label><div class="inputwrap"><input id="spending" type="number" min="0" max="10000" step="any" value="20" required><span class="unit">万円</span></div></div>
+<div class="field"><label for="returnRate">想定年間運用利回り</label><div class="inputwrap"><input id="returnRate" type="number" min="-20" max="30" step="any" value="5" required><span class="unit">%</span></div></div>
+<div class="field"><label for="side">FIRE後の副業収入（月）</label><div class="inputwrap"><input id="side" type="number" min="0" max="10000" step="any" value="5" required><span class="unit">万円</span></div></div>
+<div class="field wide"><label for="withdrawal">目標取り崩し率（年）</label><div class="inputwrap"><input id="withdrawal" type="number" min="0.1" max="100" step="any" value="4" required><span class="unit">%</span></div><p class="sub">必要資産額を決めるための仮定です。4%は試算用の初期値で、安全性を保証するものではありません。</p></div>
+</div>
+<div class="actions"><button class="primary" type="submit">計算する</button><button type="reset">初期値</button></div>
+<p class="error" id="error" role="alert" hidden></p>
+</form>
+</section>
+<section class="panel result" aria-labelledby="result-title">
+<h2 id="result-title">試算結果</h2>
+<div aria-live="polite" aria-atomic="true">
+<div class="metrics">
+<div class="metric main"><div class="label">FIRE達成の目安</div><strong class="big" id="fire-age">—</strong><small id="fire-detail"></small></div>
+<div class="metric"><div class="label">必要資産額</div><strong class="big" id="target">—</strong><small id="gap"></small></div>
+</div>
+<p class="summary" id="summary" style="margin-top:12px"></p>
+</div>
+<div class="charthead"><h2>資産残高の推移</h2><span>現在〜100歳 / 万円・億円</span></div>
+<div class="legend"><span><i class="swatch"></i>積立期間</span><span><i class="swatch ret"></i>FIRE後</span><span><i class="swatch target"></i>必要資産額</span></div>
+<canvas id="chart" role="img" aria-label="資産残高の推移グラフ"></canvas>
+<table class="milestones" aria-label="主な時点の資産残高"><thead><tr><th>時点</th><th style="text-align:right">資産残高</th></tr></thead><tbody id="milestones"></tbody></table>
+</section>
+</div>
+<section class="panel notes">
+<h2>計算根拠と前提条件</h2>
+<div class="formula">
+年間不足生活費 ＝ max(生活費 − 副業収入, 0) × 12<br>
+必要資産額 ＝ 年間不足生活費 ÷ (目標取り崩し率 ÷ 100)<br>
+月利 ＝ (1 ＋ 年間利回り ÷ 100)<sup>1/12</sup> − 1<br>
+積立中の翌月資産 ＝ 当月資産 × (1 ＋ 月利) ＋ 毎月の積立額<br>
+FIRE後の翌月資産 ＝ 当月資産 × (1 ＋ 月利) − (生活費 − 副業収入)
+</div>
+<ul>
+<li>現在の資産が必要資産額を初めて上回る、または等しくなる月をFIRE達成月とします。以降は積立を止め、毎月の生活費と副業収入の差額を反映します。</li>
+<li>積立と生活費・副業収入は月末に反映します。100歳まで月単位で計算し、資産が不足した場合は残高を0円として不足発生を表示します。借入は想定しません。副業収入が生活費を超える場合、余剰は資産に加算します。</li>
+<li>運用利回りは積立中もFIRE後も一定と仮定。生活費と収入も一定で、インフレ、税・社会保険料、運用手数料、年金、一時的な支出、運用の変動は別途計算しません。必要に応じ、それらを考慮した生活費・手取り収入・利回りを入力してください。</li>
+<li>実際の運用結果や退職可能性を保証するものではありません。副業収入がなくなるリスクなども考慮した複数の条件で試してください。</li>
+</ul>
+<p>初期値は例示用です。入力データの送信・保存は行いません。特定の投資商品の推奨や個別の退職助言を目的とするものではありません。</p>
+</section>
+<footer>IMURU研究所　人生資産研究部 / 試作版 v0.1</footer>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const ids=['age','assets','saving','spending','returnRate','side','withdrawal'];
+const nf=new Intl.NumberFormat('ja-JP',{maximumFractionDigits:1});
+const money=n=>nf.format(n)+'万円';
+function simulate(p){
+ const months=(100-p.age)*12, net=p.spending-p.side, target=Math.max(net,0)*12/(p.withdrawal/100), factor=Math.pow(1+p.returnRate/100,1/12);
+ let amount=p.assets, fire=amount>=target-1e-8?0:null, depleted=null;
+ const points=[{m:0,a:amount}];
+ for(let m=1;m<=months;m++){
+  let retired=fire!==null;
+  let next=amount*factor+(retired?-net:p.saving);
+  if(retired&&next< -1e-8&&depleted===null)depleted=m;
+  amount=Math.max(0,next);
+  if(fire===null&&amount>=target-1e-8)fire=m;
+  points.push({m,a:amount});
+ }
+ return {target,fire,depleted,points,months,net};
+}
+function ageLabel(age,m){const a=age+Math.floor(m/12),r=m%12;return a+'歳'+(r?' '+r+'か月':'');}
+let state=null;
+function read(){
+ const p=Object.fromEntries(ids.map(id=>[id,$(id).valueAsNumber]));
+ if(ids.some(id=>!Number.isFinite(p[id])||!$(id).validity.valid))return null;
+ return p;
+}
+function update(){
+ const p=read();
+ if(!p){$('error').hidden=false;$('error').textContent='各項目に入力範囲内の数値を指定してください。結果は最後の有効な条件のものです。';return;}
+ $('error').hidden=true;
+ const r=simulate(p);state={p,r};
+ $('fire-age').textContent=r.fire===null?'100歳まで未達':ageLabel(p.age,r.fire);
+ $('fire-detail').textContent=r.fire===null?'入力条件では目標に届きません':r.fire===0?'現在の資産が目標に到達済み':'今から'+Math.floor(r.fire/12)+'年'+(r.fire%12)+'か月後';
+ $('target').textContent=money(r.target);
+ $('gap').textContent=p.assets>=r.target?'目標到達済み':'現在の不足額 '+money(r.target-p.assets);
+ const last=r.points[r.points.length-1].a;
+ $('summary').textContent=r.fire===null?'年間不足生活費 '+money(Math.max(r.net,0)*12)+'。100歳時点の積立資産は '+money(last)+' です。':(r.net<=0?'副業収入で生活費を賄う前提です。':'毎月 '+money(r.net)+' を資産から取り崩す想定です。')+(r.depleted!==null?' 最初の資金不足は '+ageLabel(p.age,r.depleted)+' の見込みです。':' この一定利回りの試算では100歳時点の残高は '+money(last)+' です。');
+ const rows=[['現在（'+ageLabel(p.age,0)+'）',0]];
+ for(const a of [50,60,70,80,90,100])if(a>p.age)rows.push([a+'歳',(a-p.age)*12]);
+ if(r.fire!==null&&r.fire>0)rows.push(['FIRE達成（'+ageLabel(p.age,r.fire)+'）',r.fire]);
+ if(r.depleted!==null)rows.push(['最初の資金不足（'+ageLabel(p.age,r.depleted)+'）',r.depleted]);
+ rows.sort((a,b)=>a[1]-b[1]);
+ $('milestones').replaceChildren(...rows.map(([label,m])=>{const tr=document.createElement('tr'),th=document.createElement('th'),td=document.createElement('td');th.scope='row';th.textContent=label;td.textContent=money(r.points[m].a);tr.append(th,td);return tr}));
+ $('chart').setAttribute('aria-label','資産推移。現在 '+money(p.assets)+'、目標 '+money(r.target)+'、100歳 '+money(last)+'。'+(r.fire===null?'100歳まで未達。':'達成目安 '+ageLabel(p.age,r.fire)+'。'));
+ draw();
+}
+function draw(){
+ if(!state)return;
+ const {p,r}=state, canvas=$('chart'), w=canvas.clientWidth,h=canvas.clientHeight, dpr=window.devicePixelRatio||1;
+ if(!w||!h)return;canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);
+ const c=canvas.getContext('2d');c.scale(dpr,dpr);
+ const max=Math.max(1,r.target,...r.points.map(pt=>pt.a));
+ const exp=Math.pow(10,Math.floor(Math.log10(max/4))), frac=max/4/exp, step=(frac<=1?1:frac<=2?2:frac<=5?5:10)*exp, ceiling=step*4;
+ const compact=n=>n>=10000?nf.format(n/10000)+'億':nf.format(n);
+ c.font='11px system-ui,sans-serif';
+ const left=Math.max(47,c.measureText(compact(ceiling)).width+13),right=15,top=12,bottom=31;
+ const pw=Math.max(1,w-left-right),ph=h-top-bottom;
+ const x=m=>left+(r.months?m/r.months:0)*pw,y=a=>top+ph*(1-a/ceiling);
+ c.strokeStyle='#e0e4dd';c.fillStyle='#65736a';c.lineWidth=1;c.textAlign='right';c.textBaseline='middle';
+ for(let i=0;i<=4;i++){let v=i*step, yy=y(v);c.beginPath();c.moveTo(left,yy);c.lineTo(w-right,yy);c.stroke();c.fillText(compact(v),left-7,yy)}
+ c.textBaseline='top';
+ const ticks=[0];if(r.months>0){for(let j=1;j<=3;j++)ticks.push(Math.round(r.months/12*j/3)*12);}
+ for(const m of [...new Set(ticks)]){c.textAlign=m===0?'left':m===r.months?'right':'center';c.fillText((p.age+m/12)+'歳',x(m),h-bottom+9)}
+ c.save();c.beginPath();c.rect(left,top,pw,ph);c.clip();c.strokeStyle='#7b8274';c.setLineDash([5,4]);c.beginPath();c.moveTo(left,y(r.target));c.lineTo(w-right,y(r.target));c.stroke();c.setLineDash([]);
+ function line(start,end,color){if(end<start)return;c.strokeStyle=color;c.lineWidth=2.6;c.beginPath();for(let i=start;i<=end;i++){let pt=r.points[i];if(i===start)c.moveTo(x(pt.m),y(pt.a));else c.lineTo(x(pt.m),y(pt.a))}c.stroke();if(start===end){const pt=r.points[start];c.fillStyle=color;c.beginPath();c.arc(x(pt.m),y(pt.a),3,0,Math.PI*2);c.fill()}}
+ line(0,r.fire===null?r.months:r.fire,'#17694e');if(r.fire!==null)line(r.fire,r.months,'#cc7b41');c.restore();
+ if(r.fire!==null){let pt=r.points[r.fire];c.fillStyle='#17694e';c.beginPath();c.arc(x(pt.m),y(pt.a),4,0,Math.PI*2);c.fill();c.strokeStyle='#fff';c.lineWidth=1.5;c.stroke()}
+}
+$('form').addEventListener('submit',e=>{e.preventDefault();update()});
+$('form').addEventListener('reset',()=>setTimeout(update,0));
+ids.forEach(id=>$(id).addEventListener('input',()=>{if(read()) update();else{$('error').hidden=false;$('error').textContent='入力を確認してください。結果は最後の有効な条件のものです。';}}));
+if('ResizeObserver' in window)new ResizeObserver(draw).observe($('chart'));else window.addEventListener('resize',draw);
+update();
+</script>
+</body>
+</html>
