@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大不幸みくじ | 引かなければ、何も起きなかった。</title>
+<meta name="description" content="500分の1で大凶を引ける、架空の不幸を楽しむおみくじ。IMURU研究所 不条理研究部。">
+<meta name="theme-color" content="#eae5d9">
+<link rel="canonical" href="https://imurulab.github.io/imurulab/daifukou/">
+<style>
+*{box-sizing:border-box}html{color-scheme:light}body{margin:0;min-height:100vh;background:#eeeae0;color:#282720;font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif CJK JP",serif;line-height:1.8}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-underline-offset:4px}header{max-width:1000px;margin:auto;padding:21px 24px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #c5beb0;font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.08em}header a{text-decoration:none}main{max-width:700px;margin:auto;padding:43px 24px 36px;text-align:center}.kicker{font-size:12px;letter-spacing:.3em;color:#746d60;margin:0 0 10px}h1{font-size:clamp(40px,8vw,67px);font-weight:600;letter-spacing:.08em;line-height:1.25;margin:0}.lead{font-size:14px;letter-spacing:.08em;margin:18px 0 30px;color:#665e51}.stage{position:relative;min-height:260px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 60%,#ffffff9e,transparent 72%);margin:0 auto 19px;overflow:hidden}.box-wrap{position:relative;perspective:600px;width:176px;height:225px;display:grid;place-items:center;transform-origin:50% 90%}.shadow{position:absolute;left:3%;right:3%;height:25px;bottom:8px;background:#59482e40;border-radius:50%;filter:blur(9px)}.wood{position:relative;width:116px;height:184px;transform:rotate(-5deg);border:1px solid #624226;border-radius:7px 7px 16px 12px;background:repeating-linear-gradient(89deg,#34231118 0px,#34231118 1px,transparent 2px,transparent 9px),linear-gradient(90deg,#a16f40,#d0a26a 15%,#b1814d 67%,#82532c 68%,#ad7b48);box-shadow:inset 5px 0 8px #fff2,inset -8px 0 12px #4b301f42,5px 7px 12px #47311a43;display:grid;place-items:center}.wood:before{content:"";position:absolute;top:-12px;left:-2px;width:118px;height:25px;border-radius:50%;border:1px solid #795530;background:radial-gradient(ellipse at center,#422a14 0 12%,transparent 14%),repeating-linear-gradient(10deg,#c79c6c,#c79c6c 4px,#be8c57 5px,#c79c6c 7px);box-shadow:inset 0 -5px 3px #79552d55}.wood:after{content:"";position:absolute;left:-1px;right:-1px;bottom:7px;height:10px;border-top:1px solid #6b44295c;border-bottom:1px solid #6b44295c;border-radius:50%}.wood-label{writing-mode:vertical-rl;font-size:24px;font-weight:bold;letter-spacing:.22em;padding:13px 8px;margin-right:18px;border:1px solid #644c32a1;background:#e4c79a;color:#442e1b;box-shadow:1px 2px 2px #553d3155}.shaking{animation:shake .18s 6 alternate ease-in-out}.paper{display:none;position:absolute;top:-14px;left:76px;background:#fffdf5;border:1px solid #bdb5a2;padding:5px 11px;writing-mode:vertical-rl;font-weight:bold;font-size:18px;letter-spacing:.2em;box-shadow:2px 2px 4px #0002}.success .paper{display:block;animation:rise .5s both}.failed .box-wrap{opacity:.25;transform:translateY(9px);transition:.5s}.stage-note{position:absolute;bottom:0;left:0;right:0;font-family:system-ui,sans-serif;font-size:12px;color:#665e51;letter-spacing:.08em;min-height:25px}.failed .stage-note{color:#783d36}.success .stage-note{color:#735311}.result{max-width:560px;margin:0 auto 24px;border:1px solid #bfb7a7;border-top:3px solid #554d43;background:#f9f7ef;padding:26px 24px;text-align:left;animation:appear .45s ease-out}.result[hidden]{display:none}.result.success-result{border-top-color:#ad7b22;background:#fff9e8}.result .stamp{display:inline-block;color:#823e33;border:2px solid #823e33;font-size:14px;padding:2px 12px;transform:rotate(-4deg);letter-spacing:.18em;margin:0 0 12px}.success-result .stamp{color:#946a19;border-color:#946a19}.result h2{font-size:29px;margin:0 0 8px;line-height:1.4}.result p{margin:10px 0}.result .closing{padding-top:14px;margin-top:18px;border-top:1px solid #d9d2c3;font-weight:bold}.privacy{font-size:13px;color:#655e50}.actions{display:flex;flex-direction:column;gap:13px;align-items:center}button{font:inherit;cursor:pointer;border-radius:2px;border:1px solid #343027;background:#35312b;color:#fffaf0;font-weight:bold;min-height:56px;min-width:min(310px,100%);padding:11px 30px;letter-spacing:.10em;box-shadow:0 3px 0 #bdb4a4}button:hover:not(:disabled){background:#54483a}button:active:not(:disabled){transform:translateY(2px);box-shadow:none}button:disabled{opacity:.65;cursor:wait}button:focus-visible,a:focus-visible{outline:3px solid #936b29;outline-offset:4px}.leave{font-size:13px;color:#615b50}.odds{font-family:system-ui,sans-serif;font-size:12px;color:#756d60;margin:25px 0 0}.notice{font-family:system-ui,sans-serif;font-size:11px;color:#756d60;max-width:530px;margin:12px auto 0;text-align:center}footer{border-top:1px solid #c5beb0;font:12px system-ui,sans-serif;color:#776f62;max-width:1000px;margin:auto;text-align:center;padding:20px 24px 28px}footer a{display:inline-block;margin:4px 0}@keyframes shake{from{transform:rotate(-8deg) translateX(-5px)}to{transform:rotate(8deg) translateX(5px)}}@keyframes rise{from{transform:translateY(45px);opacity:0}to{transform:translateY(-34px);opacity:1}}@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@media(max-width:480px){header{padding:14px 17px}main{padding:32px 18px 25px}.stage{min-height:240px}.lead{margin-bottom:14px}.result{padding:20px 17px}button{width:100%}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><a href="../absurdity.html">IMURU研究所</a><span>不条理研究部</span></header>
+<main>
+<p class="kicker">御神籤</p>
+<h1>大不幸みくじ</h1>
+<p class="lead">引かなければ、何も起きなかった。</p>
+<div class="stage" id="stage" aria-hidden="true"><div class="box-wrap" id="box"><div class="shadow"></div><div class="wood"><span class="wood-label">御神籤</span></div><span class="paper">大凶</span></div><span class="stage-note" id="stage-note"></span></div>
+<section id="result" class="result" hidden aria-live="polite" aria-atomic="true"><span id="stamp" class="stamp"></span><h2 id="outcome" tabindex="-1"></h2><p id="story"></p><p id="closing" class="closing"></p><p class="privacy">今回の結果は、当サイトとあなたの心の中だけに留めておいてください。<br>他人に知らせる必要はありません。</p></section>
+<div class="actions"><button id="draw" type="button">おみくじを引く</button><a class="leave" href="../absurdity.html">何事もなく帰る</a></div>
+<p class="odds">大凶を引ける確率：1 / 500</p>
+<p class="notice">※ 結果はすべて創作です。実際の運勢や事故・病気を予測するものではありません。抽選結果は外部に送信しません。</p>
+<noscript>おみくじを引くにはJavaScriptを有効にしてください。</noscript>
+</main>
+<footer><a href="../absurdity.html">IMURU研究所 不条理研究部</a></footer>
+<script>
+"use strict";
+const events=[["感染","箱の表面に残っていたウイルスが手を介して体内に入り、数日後に発熱。寝込んでしまいました。","数日後"],["ぎっくり腰","箱を持ち上げた瞬間、腰に激痛。その場から動けなくなりました。","持ち上げた瞬間"],["追突事故","駐車場の車に別の車が追突。呼び出しの放送が流れました。","参拝中"],["冠水","帰省中の実家が大雨で浸水したと連絡が入りました。","着信あり"],["食中毒","参道で食べたものが原因で体調を崩し、急いで帰ることになりました。","参道にて"],["転倒","濡れた石段で滑り、腕を骨折しました。","石段"],["財布紛失","財布がないことに気づき、来た道を引き返しました。","受付前"],["車上荒らし","駐車場へ戻るよう連絡が入りました。窓が割られていました。","着信あり"],["水漏れ","自宅の階下から連絡。水漏れの修理を手配することになりました。","着信あり"],["電車運休","帰りの電車が運休。最終バスにも間に合いません。","運行情報"],["スマートフォン破損","着信に気を取られ、スマートフォンを石畳に落としました。","落下"],["自転車事故","境内の外で自転車と接触し、手首を負傷しました。","境内付近"],["タイヤのパンク","帰る前に気づきました。タイヤが完全につぶれていました。","駐車場"],["身内の借金","親族から借金の相談を受けました。おみくじどころではなくなりました。","着信あり"],["親族の入院","親族が急病で入院したとの連絡を受け、病院へ向かいました。","着信あり"],["ペットの脱走","家族から連絡。玄関を開けた隙にペットが逃げ出しました。","着信あり"],["実家の停電","実家が停電。冷凍庫の中身がすべて解けてしまったそうです。","着信あり"],["家族の転倒","家族が自宅で転倒。付き添いのため帰ることになりました。","着信あり"],["飛び石","駐車場で車のガラスにひびが入っていることに気づきました。","駐車場"],["落とし物","家の鍵を落としました。探しに戻ります。","参道"],["熱中症","列に並んでいる間に体調が悪くなり、休憩所に運ばれました。","待機中"],["鳥の糞","頭上から鳥の糞。洗面所を探すことになりました。","受付前"],["落雷","近くへの落雷で停電。おみくじの受付が中止になりました。","受付中止"],["突風","突風で飛ばされた看板にぶつかり、肩を痛めました。","境内付近"],["火災報知器","自宅の火災報知器が鳴ったと近所から連絡が入りました。","着信あり"],["停車中の接触","隣の車のドアがぶつかり、車体に深い傷がつきました。","駐車場"],["誤送信","家族に送るつもりの愚痴を、上司に送信しました。","送信済み"],["急な出勤","職場から緊急の呼び出し。休日がなくなりました。","着信あり"],["勤務先の閉鎖","勤め先の事業所が閉鎖されるとの通知が届きました。","通知あり"],["詐欺被害","親族が詐欺に遭ったと連絡を受け、相談に向かいました。","着信あり"],["冷蔵庫故障","冷蔵庫が故障。留守番中の家族から連絡が入りました。","着信あり"],["給湯器故障","実家の給湯器が故障し、修理の手配を頼まれました。","着信あり"],["接触事故","参道の段差でつまずき、隣の参拝者の眼鏡を壊しました。","参道"],["眼鏡破損","石段を上っている途中で眼鏡を落とし、踏まれました。","石段"],["靴底剥離","歩いている途中で靴底が剥がれ、帰ることにしました。","参道"],["ひったくり","境内へ向かう途中、バッグを奪われました。","参道"],["送金ミス","身内からの連絡で、誤って別の相手に送金したことが判明しました。","着信あり"],["相続の揉め事","親族同士の相続トラブルに巻き込まれました。","着信あり"],["雨漏り","実家の天井から雨漏り。片付けを手伝うことになりました。","着信あり"],["水道管破裂","家族から、水道管が破裂したと連絡がありました。","着信あり"],["急な発熱","待っている間に悪寒がし、家へ引き返しました。","待機中"],["虫刺され","手を伸ばした先で虫に刺され、手が腫れました。","箱の前"],["切り傷","箱の木片で指を切り、手当てが必要になりました。","箱の前"],["雪道事故","帰り道に備えていた車が雪で動けなくなりました。","駐車場"],["交通規制","近くで事故があり、帰宅経路が通行止めになりました。","道路情報"],["荷物破損","家族の大切な荷物を預かっていたのに、落として壊しました。","参道"],["家族の交通事故","家族が交通事故に遭ったとの連絡。現場へ急ぎました。","着信あり"],["自宅の窓破損","強風で飛んできたものが自宅の窓を割ったと連絡がありました。","着信あり"],["旅行中止","同行予定の家族が体調を崩し、予約していた旅行が中止になりました。","着信あり"],["駐車場閉鎖","設備の故障で駐車場の出口が閉鎖。車を出せなくなりました。","駐車場"]];
+function randomInt(max){
+  const a=new Uint32Array(1),limit=Math.floor(4294967296/max)*max;
+  do {crypto.getRandomValues(a)} while(a[0]>=limit);
+  return a[0]%max;
+}
+function drawOutcome(rand=randomInt){
+  if(rand(500)===0)return {win:true,title:"大凶",story:"おめでとうございます。無事におみくじを引くことができました。",cue:"抽選完了"};
+  const [title,story,cue]=events[rand(events.length)];
+  return {win:false,title,story,cue};
+}
+const $=id=>document.getElementById(id);
+const btn=$("draw"),stage=$("stage"),box=$("box"),result=$("result");
+let busy=false;
+btn.addEventListener("click",()=>{
+ if(busy)return;
+ busy=true;btn.disabled=true;btn.textContent="おみくじを引いています…";
+ result.hidden=true;stage.className="stage";$("stage-note").textContent="";box.classList.add("shaking");
+ const outcome=drawOutcome();
+ window.setTimeout(()=>{
+  box.classList.remove("shaking");
+  stage.classList.add(outcome.win?"success":"failed");
+  $("stage-note").textContent=outcome.cue;
+  result.className="result"+(outcome.win?" success-result":"");
+  $("stamp").textContent=outcome.win?"抽選成功":"大不幸";
+  $("outcome").textContent=outcome.title;
+  $("story").textContent=outcome.story;
+  $("closing").textContent=outcome.win?"本当に運が良かったですね。":"今回も、おみくじを引くことができませんでした。";
+  result.hidden=false;btn.textContent="もう一度引く";btn.disabled=false;busy=false;
+  $("outcome").focus({preventScroll:true});result.scrollIntoView({block:"nearest",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+ },matchMedia("(prefers-reduced-motion: reduce)").matches?0:1150);
+});
+</script>
+</body></html>
